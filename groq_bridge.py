@@ -31,8 +31,8 @@ CERT_DIR = Path.home() / ".ava_certs"
 CERT_DIR.mkdir(exist_ok=True)
 
 _tailscale_hostname = os.getenv("TAILSCALE_HOSTNAME", "")
-TAILSCALE_CERT = Path(f"/var/lib/tailscale/certs/{_tailscale_hostname}.crt") if _tailscale_hostname else Path("")
-TAILSCALE_KEY = Path(f"/var/lib/tailscale/certs/{_tailscale_hostname}.key") if _tailscale_hostname else Path("")
+TAILSCALE_CERT = Path(f"/var/lib/tailscale/certs/{_tailscale_hostname}.crt") if _tailscale_hostname else None
+TAILSCALE_KEY = Path(f"/var/lib/tailscale/certs/{_tailscale_hostname}.key") if _tailscale_hostname else None
 LOCAL_CERT = CERT_DIR / "cert.crt"
 LOCAL_KEY = CERT_DIR / "cert.key"
 
