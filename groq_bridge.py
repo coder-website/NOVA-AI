@@ -38,7 +38,7 @@ LOCAL_KEY = CERT_DIR / "cert.key"
 
 # Try to copy certs if they exist and we have permission
 try:
-    if TAILSCALE_CERT.exists() and TAILSCALE_KEY.exists():
+    if TAILSCALE_CERT and TAILSCALE_KEY and TAILSCALE_CERT.exists() and TAILSCALE_KEY.exists():
         if (
             not LOCAL_CERT.exists()
             or TAILSCALE_CERT.stat().st_mtime > LOCAL_CERT.stat().st_mtime
