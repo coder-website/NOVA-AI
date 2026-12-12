@@ -285,7 +285,7 @@ def serve_wav(path):
 
 @app.route("/")
 def index():
-    return send_from_directory(".", "ava-webui.html")
+    return send_from_directory(".", "webui.html")
 
 
 @app.route("/get_audio")
