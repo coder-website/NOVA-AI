@@ -758,7 +758,7 @@ def generate_title():
 
 @app.route("/agent-mode")
 def agent_mode():
-    return send_from_directory(".", "ava-agent.html")
+    return send_from_directory(".", "agent.html")
 
 
 # ── AGENT PIPELINE ────────────────────────────────────────────────────────────
